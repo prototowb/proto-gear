@@ -1,5 +1,8 @@
 # Proto Gear
 
+> **Retired.** Proto Gear is no longer developed. Its successor is [Arsenal Frame](https://rawrco.de/project/arsenal-frame/), which is not publicly available.
+> The code stays here under the [MIT License](LICENSE). The last release is [v0.22.0](https://github.com/prototowb/proto-gear/releases/tag/v0.22.0).
+
 > Model-agnostic coordination scaffolding for human-AI development teams
 
 [![Version](https://img.shields.io/badge/version-0.8.2-blue)](https://github.com/proto-gear/proto-gear)
